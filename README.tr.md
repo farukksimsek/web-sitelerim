@@ -61,6 +61,10 @@ Ankara Çayyolu'nda hizmet veren bir tesisat firması için hazırladığım tan
 
 **Kullanılanlar:** HTML, CSS, JavaScript, Google İşletme Profili
 
+## Lisans
+
+Tüm hakları saklıdır. Ekran görüntülerindeki sitelerin içeriği sahiplerine aittir. Ayrıntı: [LICENSE](LICENSE)
+
 ---
 
 Diğer projelerim: [Rig & Repair](https://github.com/farukksimsek/rig-and-repair) · [Dijital Kütüphane](https://github.com/farukksimsek/dijital-kutuphane)

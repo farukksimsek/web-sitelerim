@@ -73,6 +73,10 @@ A website for a plumbing company in Çayyolu, Ankara. It is one of the first web
 
 **Built with:** HTML, CSS, JavaScript, Google Business Profile
 
+## License
+
+All rights reserved. The texts and screenshots show sites that belong to their owners. Details: [LICENSE](LICENSE)
+
 ---
 
 **My other projects:** [Rig & Repair](https://github.com/farukksimsek/rig-and-repair) · [Dijital Kütüphane](https://github.com/farukksimsek/dijital-kutuphane)
