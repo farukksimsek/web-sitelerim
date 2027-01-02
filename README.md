@@ -1,64 +1,78 @@
-# Web sitelerim
+<h1 align="center">My Websites</h1>
 
-Hazırladığım web sitelerinin tanıtımı. Bu depoda yalnızca açıklamalar ve ekran görüntüleri var, sitelerin kaynak kodu paylaşılmıyor.
+<p align="center">
+  A showcase of the websites I have built.
+</p>
 
-| Site | Ne için | Durum |
-|---|---|---|
-| [Yerin Hafızası](#yerin-hafızası) | Coğrafya videoları, harita projeleri ve oyunlar | [Yayında](https://yerinhafizasi.com/) |
-| [farukkucuksimsek.com](#farukkucuksimsekcom) | Kişisel sitem | [Yayında](https://farukkucuksimsek.com/) |
-| [Çayyolu Yıldız Tesisat](#çayyolu-yıldız-tesisat) | Tesisat firması tanıtımı | Şu an yayında değil |
+<p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1572B6" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white" alt="Firebase">
+</p>
+
+| Site | What it is | Status |
+| --- | --- | --- |
+| [Yerin Hafızası](#yerin-hafızası) | Geography videos, map projects and games | [Live](https://yerinhafizasi.com/) |
+| [farukkucuksimsek.com](#farukkucuksimsekcom) | My personal site | [Live](https://farukkucuksimsek.com/) |
+| [Çayyolu Yıldız Tesisat](#çayyolu-yıldız-tesisat) | A plumbing company's website | Currently offline |
+
+This repository holds only descriptions and screenshots. The source code of the sites is not shared.
 
 ## Yerin Hafızası
 
-![Yerin Hafızası ana sayfası](gorseller/yerin-hafizasi.jpg)
+![Yerin Hafızası home page](gorseller/yerin-hafizasi.jpg)
 
-Coğrafya ve jeomorfoloji alanında çalışan bir içerik üreticisinin sitesi. Projenin temeli ve içerikleri ona ait. Ben web sitesine dönüştürme kısmında yer aldım, sitenin fikirlerini birlikte olgunlaştırdık.
+The website of a content creator who works on geography and geomorphology. The idea behind the project and its content are theirs. I worked on turning it into a website, and we developed the ideas for the site together.
 
-- Tür ve platforma göre filtrelenen video arşivi
-- Kategorilere ayrılmış GIS ve harita projeleri
-- Harita üzerinde oynanan üç coğrafya oyunu
-- İçerik eklenebilen yönetim paneli, koyu ve açık tema
+- Video archive filtered by type and platform
+- GIS and map projects sorted into categories
+- Three geography games played on a map
+- Admin panel for adding content, dark and light themes
 
-| Harita oyunu | GIS projeleri | İçerikler |
-|---|---|---|
-| ![Harita oyunu](gorseller/yerin-hafizasi-1.jpg) | ![GIS projeleri](gorseller/yerin-hafizasi-3.jpg) | ![İçerikler](gorseller/yerin-hafizasi-4.jpg) |
+| Map game | GIS projects | Content |
+| :---: | :---: | :---: |
+| ![Map game](gorseller/yerin-hafizasi-1.jpg) | ![GIS projects](gorseller/yerin-hafizasi-3.jpg) | ![Content page](gorseller/yerin-hafizasi-4.jpg) |
 
-**Kullanılanlar:** HTML, CSS, JavaScript, Supabase. Tasarımlarda yapay zekâdan yararlandım.
+**Built with:** HTML, CSS, JavaScript, Supabase. I used AI tools for the designs.
 
-**Siteyi aç:** [yerinhafizasi.com](https://yerinhafizasi.com/)
+**Visit:** [yerinhafizasi.com](https://yerinhafizasi.com/)
 
 ## farukkucuksimsek.com
 
-![Kişisel sitemin ana sayfası](gorseller/kisisel-site.jpg)
+![Home page of my personal site](gorseller/kisisel-site.jpg)
 
-Projelerimi, deneyimimi ve iletişim bilgilerimi topladığım site. Hazır tema kullanmadım. Yeni projeyi yönetim panelinden ekliyorum, dosya yüklemeden sitede görünüyor.
+The site where I keep my projects, experience and contact details. No ready-made theme. I add new projects from an admin panel, and they appear on the site without uploading any files.
 
-- Kategorilere göre filtrelenen projeler ve görselli detay sayfaları
-- Proje eklemek ve düzenlemek için şifreli yönetim paneli
-- Telefon ve bilgisayara uyumlu tasarım
+- Projects filtered by category, with illustrated detail pages
+- Password-protected admin panel for adding and editing projects
+- Works on phones and computers
 
-![Sayfaları keşfet bölümü](gorseller/kisisel-site-1.jpg)
+![The section for exploring the pages](gorseller/kisisel-site-1.jpg)
 
-**Kullanılanlar:** HTML, CSS, JavaScript, Firebase. Siteyi Claude ile birlikte geliştirdim.
+**Built with:** HTML, CSS, JavaScript, Firebase. I developed the site together with Claude.
 
-**Siteyi aç:** [farukkucuksimsek.com](https://farukkucuksimsek.com/)
+**Visit:** [farukkucuksimsek.com](https://farukkucuksimsek.com/)
 
 ## Çayyolu Yıldız Tesisat
 
-![Yıldız Tesisat hizmetler sayfası](gorseller/yildiz-tesisat.jpg)
+![Yıldız Tesisat services page](gorseller/yildiz-tesisat.jpg)
 
-Ankara Çayyolu'nda hizmet veren bir tesisat firması için hazırladığım tanıtım sitesi. Yaptığım ilk web sitelerinden biri. Siteyle birlikte firmanın Google işletme kaydını da oluşturdum.
+A website for a plumbing company in Çayyolu, Ankara. It is one of the first websites I made. I also set up the company's Google Business Profile along with it.
 
-- Ana sayfa, Hakkımızda, Hizmetlerimiz, Galeri ve İletişim sayfaları
-- Her sayfada görünen hızlı arama düğmesi
-- Telefonda açılır menü
+- Home, About, Services, Gallery and Contact pages
+- A quick call button on every page
+- A collapsible menu on phones
 
-| Hizmet listesi | Hakkımızda |
-|---|---|
-| ![Hizmet listesi](gorseller/yildiz-tesisat-1.jpg) | ![Hakkımızda](gorseller/yildiz-tesisat-2.jpg) |
+| Services | About |
+| :---: | :---: |
+| ![List of services](gorseller/yildiz-tesisat-1.jpg) | ![About page](gorseller/yildiz-tesisat-2.jpg) |
 
-**Kullanılanlar:** HTML, CSS, JavaScript, Google İşletme Profili
+**Built with:** HTML, CSS, JavaScript, Google Business Profile
 
 ---
 
-Diğer projelerim: [BYTEHANE](https://github.com/farukksimsek/bytehane) · [Dijital Kütüphane](https://github.com/farukksimsek/dijital-kutuphane)
+**My other projects:** [Rig & Repair](https://github.com/farukksimsek/rig-and-repair) · [Dijital Kütüphane](https://github.com/farukksimsek/dijital-kutuphane)
